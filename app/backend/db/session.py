@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 from app.backend.core.config import CONNECTION_STRING
-from models.base import Base
+from app.backend.models.base import Base
 
 
 engine = create_engine(CONNECTION_STRING)

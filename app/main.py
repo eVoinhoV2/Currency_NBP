@@ -1,10 +1,12 @@
-from backend.core.config import CONNECTION_STRING
-from backend.models.currency import Base
-from backend.db.session import engine
-from sqlalchemy import create_engine
+from app.backend.models.currency import Base
+from app.backend.db.session import engine
+
 
 def main():
+    """Create database tables and expose the application entry point."""
+    Base.metadata.create_all(engine)
 
-    # If tables do not exist, create them
-    Base.metadata.create_all(engine) 
+
+if __name__ == "__main__":
+    main()
     
